@@ -1,0 +1,19 @@
+{
+  "name": "reseassistenten",
+  "displayName": "ReseAssistenten",
+  "version": "0.2.6",
+  "description": "Trip planning, SAS award flights and EuroBonus for your AI agent via MCP. Includes skills to plan SAS award trips, run Resekontroll, coach your EuroBonus status, add bookings to your trips and watch for award seats.",
+  "author": {
+    "name": "Mindtravel",
+    "email": "reseassistenten@mindtravel.se",
+    "url": "https://mindtravel.se"
+  },
+  "homepage": "https://reseassistenten.se",
+  "repository": "https://github.com/ReseAssistenten/plugin",
+  "license": "MIT",
+  "keywords": ["travel", "sas", "eurobonus", "award", "flights", "reseassistenten"],
+  "documentationUrl": "https://reseassistenten.se",
+  "supportUrl": "https://reseassistenten.se",
+  "privacyPolicyUrl": "https://reseassistenten.se/privacy",
+  "termsOfServiceUrl": "https://reseassistenten.se/terms"
+}
